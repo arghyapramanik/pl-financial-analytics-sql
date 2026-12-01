@@ -11,7 +11,7 @@
 
 ![Python](https://img.shields.io/badge/Python-Planned-lightgrey?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Planned-lightgrey?style=for-the-badge&logo=powerbi&logoColor=white)
-![Status](https://img.shields.io/badge/Status-In%20Progress%20(2%20of%209%20SQL%20phases)-F59E0B?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Progress%20(3%20of%209%20SQL%20phases)-F59E0B?style=for-the-badge)
 
 </div>
 
